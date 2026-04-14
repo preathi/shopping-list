@@ -1,0 +1,169 @@
+.app-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-container {
+  flex: 1;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.glass-card {
+  padding: 32px 24px;
+  margin-top: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Dashboard UI */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header-bar .btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text-main);
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+
+.header-bar .btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.add-item-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.add-item-bar input[type="text"] {
+  margin-bottom: 0;
+  flex: 3;
+}
+.add-item-bar input[type="tel"] {
+  margin-bottom: 0;
+  flex: 1; 
+}
+.add-item-bar .btn-primary {
+  padding: 0 20px;
+}
+
+.list-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.section-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--surface-bg);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--border-radius-sm);
+  transition: all 0.3s ease;
+}
+
+.item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 12px;
+}
+
+.item-name {
+  font-weight: 600;
+  color: var(--text-main);
+  font-size: 1.05rem;
+}
+
+.item-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.checkbox-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: transparent;
+}
+
+.item-row.bought {
+  opacity: 0.6;
+}
+.item-row.bought .checkbox-circle {
+  background: var(--success-color);
+  border-color: var(--success-color);
+  color: white;
+}
+.item-row.bought .item-name {
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  background: transparent;
+  color: var(--danger-color);
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+.delete-btn:hover {
+  transform: scale(1.1);
+}
+
+.share-code-box {
+  background: rgba(0,0,0,0.05);
+  padding: 12px;
+  border-radius: var(--border-radius-sm);
+  text-align: center;
+  font-family: monospace;
+  font-size: 1.25rem;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+  color: var(--primary-color);
+  font-weight: bold;
+}
